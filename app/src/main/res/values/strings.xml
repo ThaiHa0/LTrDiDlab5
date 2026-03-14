@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">woof app</string>
+
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_name_3">Frankie</string>
+    <string name="dog_name_4">Nox</string>
+    <string name="dog_name_5">Faye</string>
+    <string name="dog_name_6">Bella</string>
+    <string name="dog_name_7">Moana</string>
+    <string name="dog_name_8">Tzeitel</string>
+    <string name="dog_name_9">Leroy</string>
+    <string name="dog_hobby_1">Stealing socks</string>
+    <string name="dog_hobby_2">Sleeping all day</string>
+    <string name="dog_hobby_3">Stealing socks</string>
+    <string name="dog_hobby_4">Digging holes</string>
+    <string name="dog_hobby_5">Stealing socks</string>
+    <string name="dog_hobby_6">Sleeping all day</string>
+    <string name="dog_hobby_7">Playing with toys</string>
+    <string name="dog_hobby_8">Digging holes</string>
+    <string name="dog_hobby_9">Digging holes</string>
+
+    <string name="years_old">%1$d years old</string>
+</resources>
